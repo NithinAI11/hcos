@@ -1,21 +1,19 @@
 <div align="center">
 
-<br/>
-
-```
+<pre>
 ██╗  ██╗ ██████╗ ██████╗ ███████╗
 ██║  ██║██╔════╝██╔═══██╗██╔════╝
 ███████║██║     ██║   ██║███████╗
 ██╔══██║██║     ██║   ██║╚════██║
 ██║  ██║╚██████╗╚██████╔╝███████║
 ╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚══════╝
-```
+</pre>
 
 # Healthcare Cognitive Operating System
 
 ### *A cognitive intelligence layer for clinical medicine — not another EHR.*
 
-<br/>
+</div>
 
 [![Status](https://img.shields.io/badge/Status-Early%20Prototype-orange?style=for-the-badge)](https://github.com/NithinAI11)
 [![Architecture](https://img.shields.io/badge/Architecture-Multi--Agent%20LangGraph-blueviolet?style=for-the-badge)](https://github.com/NithinAI11)
