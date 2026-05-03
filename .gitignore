@@ -3,6 +3,7 @@ snapshot.py
 ui-snapshot.py
 ui-app.py
 ui-dump.py
+ui-apply.py
 
 # ── DATABASE & ENVIRONMENT ──
 hcos.db
