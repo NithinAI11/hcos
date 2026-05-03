@@ -1,0 +1,35 @@
+/* Custom Interactive Citations Styles */
+.hcos-citation {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(56, 189, 248, 0.1); /* T.accentGlow */
+  color: #38bdf8; /* T.accent2 */
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 4px;
+  padding: 1px 6px;
+  margin: 0 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.hcos-citation:hover {
+  background: rgba(56, 189, 248, 0.25);
+  border-color: #38bdf8;
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
+  transform: translateY(-1px);
+}
+
+.hcos-citation:active {
+  transform: translateY(0px);
+}
+
+/* Animations for the Dossier */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
